@@ -1,0 +1,274 @@
+[
+  {
+    "image": "https://i.ibb.co.com/G3tWYXK9/photo-1662070479020-73f77887c87c.jpg",
+    "title": "Facebook",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 1,
+    "description": "Connect with friends, share updates, photos, and videos.",
+    "size": 65,
+    "reviews": 145000000,
+    "ratingAvg": 4.1,
+    "downloads": "11M",
+    "ratings": [
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 2500000 },
+      { "name": "4 star", "count": 30000000 },
+      { "name": "5 star", "count": 112000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/qYB22tSM/photo-1661953118591-2f5be524698e.jpg",
+    "title": "Instagram",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 2,
+    "description": "Create and share photos, stories, reels and connect with others.",
+    "size": 52,
+    "reviews": 135000000,
+    "ratingAvg": 4.4,
+    "downloads": "123M",
+    "ratings": [
+      { "name": "1 star", "count": 2200000 },
+      { "name": "2 star", "count": 1100000 },
+      { "name": "3 star", "count": 4000000 },
+      { "name": "4 star", "count": 38000000 },
+      { "name": "5 star", "count": 98000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/GqZH0PW/photo-1611605698323-b1e99cfd37ea.jpg",
+    "title": "TikTok",
+    "companyName": "TikTok Pte. Ltd.",
+    "id": 3,
+    "description": "Watch and create short videos with music, effects, and filters.",
+    "size": 48,
+    "reviews": 60000000,
+    "ratingAvg": 4.3,
+    "downloads": "50M",
+    "ratings": [
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 900000 },
+      { "name": "3 star", "count": 1600000 },
+      { "name": "4 star", "count": 11000000 },
+      { "name": "5 star", "count": 45000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/zHhCnhff/collection-different-snapchat-icons-social-media-logo-line-art-flat-style-isolated-white-background.avif",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "id": 4,
+    "description": "Send snaps, message friends, and explore spotlight videos.",
+    "size": 40,
+    "reviews": 32000000,
+    "ratingAvg": 4.1,
+    "downloads": "70M",
+    "ratings": [
+      { "name": "1 star", "count": 900000 },
+      { "name": "2 star", "count": 700000 },
+      { "name": "3 star", "count": 1500000 },
+      { "name": "4 star", "count": 6000000 },
+      { "name": "5 star", "count": 22000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/bRqzq4y5/unnamed.png",
+    "title": "WhatsApp",
+    "companyName": "WhatsApp LLC",
+    "id": 5,
+    "description": "Fast, secure messaging and calling worldwide.",
+    "size": 38,
+    "reviews": 190000000,
+    "ratingAvg": 4.3,
+    "downloads": "90M",
+    "ratings": [
+      { "name": "1 star", "count": 1300000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 2000000 },
+      { "name": "4 star", "count": 24000000 },
+      { "name": "5 star", "count": 162000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Mx9x4gLk/photo-1637592156979-95f44c286423.jpg",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "id": 6,
+    "description": "Fast, secure, and cloud-based messaging with advanced features.",
+    "size": 40,
+    "reviews": 12000000,
+    "ratingAvg": 4.5,
+    "downloads": "20M",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 180000 },
+      { "name": "3 star", "count": 560000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 9000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/NgLTs6gq/photo-1611339555312-e607c8352fd7.jpg",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "id": 7,
+    "description": "Stream millions of songs, podcasts, and playlists.",
+    "size": 32,
+    "reviews": 29000000,
+    "ratingAvg": 4.4,
+    "downloads": "60M",
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 4500000 },
+      { "name": "5 star", "count": 23000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/rRN1gLBT/photo-1649180543887-158357417159.jpg",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 8,
+    "description": "Watch, upload, and share videos from creators around the world.",
+    "size": 45,
+    "reviews": 145000000,
+    "ratingAvg": 4.5,
+    "downloads": "80M",
+    "ratings": [
+      { "name": "1 star", "count": 1700000 },
+      { "name": "2 star", "count": 900000 },
+      { "name": "3 star", "count": 2400000 },
+      { "name": "4 star", "count": 34000000 },
+      { "name": "5 star", "count": 107000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/nssX7F7J/unnamed.jpg",
+    "title": "Google Maps",
+    "companyName": "Google LLC",
+    "id": 9,
+    "description": "Navigation, real-time traffic, and local business information.",
+    "size": 37,
+    "reviews": 160000000,
+    "ratingAvg": 4.3,
+    "downloads": "90M",
+    "ratings": [
+      { "name": "1 star", "count": 2000000 },
+      { "name": "2 star", "count": 1600000 },
+      { "name": "3 star", "count": 4000000 },
+      { "name": "4 star", "count": 46000000 },
+      { "name": "5 star", "count": 106000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/LdhGPCbm/black-brand-new-twitter-x-logo-icon-1129635-1.avif",
+    "title": "Twitter (X)",
+    "companyName": "X Corp.",
+    "id": 10,
+    "description": "Follow trending news, tweets, and global conversations.",
+    "size": 34,
+    "reviews": 19000000,
+    "ratingAvg": 3.8,
+    "downloads": "100M",
+    "ratings": [
+      { "name": "1 star", "count": 1600000 },
+      { "name": "2 star", "count": 900000 },
+      { "name": "3 star", "count": 2100000 },
+      { "name": "4 star", "count": 4000000 },
+      { "name": "5 star", "count": 10400000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/nq5QW9JZ/photo-1611944212129-29977ae1398c.jpg",
+    "title": "LinkedIn",
+    "companyName": "LinkedIn",
+    "id": 11,
+    "description": "Grow your career, connect with professionals, and find jobs.",
+    "size": 42,
+    "reviews": 38000000,
+    "ratingAvg": 4.4,
+    "downloads": "210M",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 3600000 },
+      { "name": "5 star", "count": 33000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/B2wx5Fhs/free-fire-gi0jpopdq4b0q5aj.jpg",
+    "title": "Garena Free Fire",
+    "companyName": "Garena International I",
+    "id": 12,
+    "description": "A fast-paced battle royale game — parachute, loot, survive and be the last one standing.",
+    "size": 600,
+    "reviews": 60000000,
+    "ratingAvg": 4.2,
+    "downloads": "500M",
+    "ratings": [
+      { "name": "1 star", "count": 2000000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 5000000 },
+      { "name": "4 star", "count": 18000000 },
+      { "name": "5 star", "count": 37000000 }
+    ]
+  },
+  
+  {
+    "image": "https://i.ibb.co.com/fVT4YfS1/pubg.avif",
+    "title": "PUBG Mobile",
+    "companyName": "Tencent Games",
+    "id": 13,
+    "description": "Battle royale game with high-quality graphics and multiplayer mode.",
+    "size": 600,
+    "reviews": 44000000,
+    "ratingAvg": 4.3,
+    "downloads": "1000M",
+    "ratings": [
+      { "name": "1 star", "count": 3000000 },
+      { "name": "2 star", "count": 1600000 },
+      { "name": "3 star", "count": 4000000 },
+      { "name": "4 star", "count": 10000000 },
+      { "name": "5 star", "count": 25000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/RT4LzFNR/Fd-TZ8f-400x400.jpg",
+    "title": "Clash of Clans",
+    "companyName": "Supercell",
+    "id": 14,
+    "description": "Build your village, train troops, and attack others.",
+    "size": 180,
+    "reviews": 59000000,
+    "ratingAvg": 4.6,
+    "downloads": "60M",
+    "ratings": [
+      { "name": "1 star", "count": 600000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 1000000 },
+      { "name": "4 star", "count": 6000000 },
+      { "name": "5 star", "count": 51000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/cS0827bz/66e7fcb1bfdb94001d7268a7.jpg",
+    "title": "Subway Surfers",
+    "companyName": "SYBO Games",
+    "id": 15,
+    "description": "Run, dodge obstacles, and collect coins in this endless runner game.",
+    "size": 140,
+    "reviews": 38000000,
+    "ratingAvg": 4.4,
+    "downloads": "99 M",
+    "ratings": [
+      
+      { "name": "5 star", "count": 28000000 },
+      { "name": "2 star", "count": 1600000 },
+      { "name": "3 star", "count": 4000000 },
+      { "name": "4 star", "count": 10000000 },
+      { "name": "5 star", "count": 25000000 }
+    ]
+  }
+]
